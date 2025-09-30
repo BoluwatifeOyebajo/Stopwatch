@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="theme-toggle-container">
+        <label class="theme-switch">
+            <input type="checkbox" id="themeToggle" onchange="toggleTheme()">
+            <span class="slider"></span>
+        </label>
+    </div>
+    
+    <div class="container">
+        <h1>Stopwatch</h1>
+        
+        <div class="display" id="display">
+            00:00:00<span class="milliseconds">.000</span>
+        </div>
+        
+        <div class="controls">
+            <button class="start-btn" onclick="start()">Start</button>
+            <button class="stop-btn" onclick="stop()">Stop</button>
+            <button class="lap-btn" onclick="recordLap()">Lap</button>
+            <button class="reset-btn" onclick="reset()">Reset</button>
+        </div>
+        
+        <div class="lap-times" id="lapTimes"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
